@@ -1,0 +1,2712 @@
+{
+  "seed": 91485,
+  "node": "v24.22.3",
+  "magick": "Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org",
+  "pillow": "12.1.1",
+  "summary": {
+    "count": 48,
+    "validMagick": 48,
+    "smaller": 34,
+    "equal": 14,
+    "larger": 0,
+    "gainsOverReserved": 24,
+    "gainsOverKeep": 25,
+    "totals": {
+      "full": 692073,
+      "crop": 324236,
+      "keep": 312594,
+      "reserved": 302323,
+      "bytes": 301038,
+      "magick": 320705
+    }
+  },
+  "rows": [
+    {
+      "bytes": 824,
+      "full": 5295,
+      "crop": 1662,
+      "keep": 1331,
+      "reserved": 830,
+      "points": 2,
+      "area": 165,
+      "ms": 68.736,
+      "rssKiB": 37420,
+      "harnessMs": 129.89,
+      "case": 0,
+      "w": 75,
+      "h": 38,
+      "frames": 11,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 305.846,
+          "bytes": 1039,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 569.115,
+          "bytes": 1069,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 36.982,
+          "bytes": 824,
+          "decoded": "ok"
+        }
+      },
+      "magick": 824,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 777,
+      "full": 3916,
+      "crop": 777,
+      "keep": 777,
+      "reserved": 783,
+      "points": 1,
+      "area": 0,
+      "ms": 52.901,
+      "rssKiB": 37504,
+      "harnessMs": 120.524,
+      "case": 1,
+      "w": 75,
+      "h": 41,
+      "frames": 8,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 92.088,
+          "bytes": 944,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 362.035,
+          "bytes": 956,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 27.282,
+          "bytes": 777,
+          "decoded": "ok"
+        }
+      },
+      "magick": 777,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1773,
+      "full": 1796,
+      "crop": 1783,
+      "keep": 1781,
+      "reserved": 1779,
+      "points": 5,
+      "area": 3300,
+      "ms": 101.907,
+      "rssKiB": 39036,
+      "harnessMs": 174.255,
+      "case": 2,
+      "w": 75,
+      "h": 44,
+      "frames": 15,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 120.103,
+          "bytes": 2273,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 652.298,
+          "bytes": 2393,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 56.249,
+          "bytes": 1779,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1779,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 7081,
+      "full": 7081,
+      "crop": 7081,
+      "keep": 7081,
+      "reserved": 7087,
+      "points": 1,
+      "area": 0,
+      "ms": 98.374,
+      "rssKiB": 37312,
+      "harnessMs": 165.147,
+      "case": 3,
+      "w": 75,
+      "h": 47,
+      "frames": 12,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 94.451,
+          "bytes": 9897,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 580.001,
+          "bytes": 9970,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 36.42,
+          "bytes": 6829,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 9897,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 903,
+      "full": 5630,
+      "crop": 1507,
+      "keep": 1248,
+      "reserved": 909,
+      "points": 2,
+      "area": 165,
+      "ms": 57.559,
+      "rssKiB": 36888,
+      "harnessMs": 117.703,
+      "case": 4,
+      "w": 75,
+      "h": 50,
+      "frames": 9,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 56.654,
+          "bytes": 1070,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 347.461,
+          "bytes": 1088,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 30.954,
+          "bytes": 903,
+          "decoded": "ok"
+        }
+      },
+      "magick": 903,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1172,
+      "full": 9796,
+      "crop": 1172,
+      "keep": 1172,
+      "reserved": 1178,
+      "points": 1,
+      "area": 0,
+      "ms": 96.644,
+      "rssKiB": 38224,
+      "harnessMs": 146.428,
+      "case": 5,
+      "w": 75,
+      "h": 54,
+      "frames": 16,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 68.057,
+          "bytes": 1481,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 649.166,
+          "bytes": 1528,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 49.403,
+          "bytes": 1172,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1172,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1694,
+      "full": 1714,
+      "crop": 1704,
+      "keep": 1702,
+      "reserved": 1700,
+      "points": 4,
+      "area": 4218,
+      "ms": 88.234,
+      "rssKiB": 38272,
+      "harnessMs": 153.563,
+      "case": 6,
+      "w": 75,
+      "h": 57,
+      "frames": 13,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 58.712,
+          "bytes": 2104,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 543.083,
+          "bytes": 2204,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 39.314,
+          "bytes": 1700,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1700,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 6700,
+      "full": 6700,
+      "crop": 6700,
+      "keep": 6700,
+      "reserved": 6706,
+      "points": 1,
+      "area": 0,
+      "ms": 71.26,
+      "rssKiB": 38220,
+      "harnessMs": 141.159,
+      "case": 7,
+      "w": 75,
+      "h": 60,
+      "frames": 9,
+      "colors": 2,
+      "variants": {
+        "opt": {
+          "ms": 95.479,
+          "bytes": 9261,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 366.278,
+          "bytes": 9309,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 32.986,
+          "bytes": 6474,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 9261,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1211,
+      "full": 11467,
+      "crop": 2640,
+      "keep": 2272,
+      "reserved": 1238,
+      "points": 2,
+      "area": 165,
+      "ms": 94.754,
+      "rssKiB": 37868,
+      "harnessMs": 165.407,
+      "case": 8,
+      "w": 75,
+      "h": 29,
+      "frames": 17,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 58.529,
+          "bytes": 1471,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 727.739,
+          "bytes": 1536,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 45.624,
+          "bytes": 1211,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 1471,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1182,
+      "full": 8607,
+      "crop": 1182,
+      "keep": 1182,
+      "reserved": 1209,
+      "points": 1,
+      "area": 0,
+      "ms": 72.281,
+      "rssKiB": 37788,
+      "harnessMs": 119.912,
+      "case": 9,
+      "w": 75,
+      "h": 32,
+      "frames": 13,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 56.9,
+          "bytes": 1458,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 535.73,
+          "bytes": 1441,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 40.701,
+          "bytes": 1182,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1182,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1110,
+      "full": 1120,
+      "crop": 1114,
+      "keep": 1112,
+      "reserved": 1142,
+      "points": 3,
+      "area": 2590,
+      "ms": 76.541,
+      "rssKiB": 36204,
+      "harnessMs": 134.137,
+      "case": 10,
+      "w": 75,
+      "h": 35,
+      "frames": 10,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 59.662,
+          "bytes": 1406,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 450.778,
+          "bytes": 1476,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 27.106,
+          "bytes": 1116,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1116,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 15184,
+      "full": 15184,
+      "crop": 15184,
+      "keep": 15184,
+      "reserved": 15254,
+      "points": 1,
+      "area": 0,
+      "ms": 131.305,
+      "rssKiB": 40292,
+      "harnessMs": 210.03,
+      "case": 11,
+      "w": 75,
+      "h": 38,
+      "frames": 17,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 66.65,
+          "bytes": 17416,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 702.284,
+          "bytes": 17658,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 46.528,
+          "bytes": 15109,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 17416,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1391,
+      "full": 13233,
+      "crop": 2271,
+      "keep": 2095,
+      "reserved": 1417,
+      "points": 2,
+      "area": 165,
+      "ms": 83.357,
+      "rssKiB": 37060,
+      "harnessMs": 144.36,
+      "case": 12,
+      "w": 75,
+      "h": 41,
+      "frames": 14,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 61.569,
+          "bytes": 1660,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 588.879,
+          "bytes": 1657,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 58.241,
+          "bytes": 1391,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 1657,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1350,
+      "full": 9202,
+      "crop": 1350,
+      "keep": 1350,
+      "reserved": 1375,
+      "points": 1,
+      "area": 0,
+      "ms": 63.894,
+      "rssKiB": 37500,
+      "harnessMs": 117.8,
+      "case": 13,
+      "w": 75,
+      "h": 44,
+      "frames": 10,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 59.043,
+          "bytes": 1572,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 424.996,
+          "bytes": 1550,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 55.085,
+          "bytes": 1350,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1350,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2114,
+      "full": 2138,
+      "crop": 2123,
+      "keep": 2122,
+      "reserved": 2162,
+      "points": 4,
+      "area": 3525,
+      "ms": 202.96,
+      "rssKiB": 38376,
+      "harnessMs": 274.395,
+      "case": 14,
+      "w": 75,
+      "h": 47,
+      "frames": 18,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 87.238,
+          "bytes": 2724,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 810.002,
+          "bytes": 2874,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 63.101,
+          "bytes": 2126,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2126,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 16102,
+      "full": 16102,
+      "crop": 16102,
+      "keep": 16102,
+      "reserved": 16164,
+      "points": 1,
+      "area": 0,
+      "ms": 147.721,
+      "rssKiB": 40272,
+      "harnessMs": 242.037,
+      "case": 15,
+      "w": 75,
+      "h": 50,
+      "frames": 14,
+      "colors": 4,
+      "variants": {
+        "opt": {
+          "ms": 68.054,
+          "bytes": 18599,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 648.097,
+          "bytes": 18775,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 66.32,
+          "bytes": 16079,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 18599,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2082,
+      "full": 18599,
+      "crop": 3685,
+      "keep": 2890,
+      "reserved": 2082,
+      "points": 2,
+      "area": 165,
+      "ms": 62.216,
+      "rssKiB": 38084,
+      "harnessMs": 150.762,
+      "case": 16,
+      "w": 75,
+      "h": 53,
+      "frames": 11,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 89.648,
+          "bytes": 2242,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 548.964,
+          "bytes": 2243,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 65.954,
+          "bytes": 2082,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2242,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2451,
+      "full": 27685,
+      "crop": 2451,
+      "keep": 2451,
+      "reserved": 2451,
+      "points": 1,
+      "area": 0,
+      "ms": 109.003,
+      "rssKiB": 40700,
+      "harnessMs": 177.988,
+      "case": 17,
+      "w": 75,
+      "h": 57,
+      "frames": 18,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 75.019,
+          "bytes": 2731,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 875.312,
+          "bytes": 2742,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 63.064,
+          "bytes": 2451,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2451,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2015,
+      "full": 2056,
+      "crop": 2025,
+      "keep": 2024,
+      "reserved": 2015,
+      "points": 3,
+      "area": 4500,
+      "ms": 84.306,
+      "rssKiB": 37788,
+      "harnessMs": 143.015,
+      "case": 18,
+      "w": 75,
+      "h": 60,
+      "frames": 15,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 62.326,
+          "bytes": 2468,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 627.325,
+          "bytes": 2588,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 42.709,
+          "bytes": 2019,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2019,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 11596,
+      "full": 11596,
+      "crop": 11596,
+      "keep": 11596,
+      "reserved": 11596,
+      "points": 1,
+      "area": 0,
+      "ms": 59.834,
+      "rssKiB": 36932,
+      "harnessMs": 161.219,
+      "case": 19,
+      "w": 75,
+      "h": 29,
+      "frames": 12,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 54.888,
+          "bytes": 12399,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 515.229,
+          "bytes": 12567,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 30.275,
+          "bytes": 11564,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 12399,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1325,
+      "full": 8206,
+      "crop": 2150,
+      "keep": 1786,
+      "reserved": 1325,
+      "points": 2,
+      "area": 165,
+      "ms": 37.074,
+      "rssKiB": 36928,
+      "harnessMs": 96.425,
+      "case": 20,
+      "w": 75,
+      "h": 32,
+      "frames": 8,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 56.647,
+          "bytes": 1446,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 422.619,
+          "bytes": 1436,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 39.583,
+          "bytes": 1325,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 1436,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1691,
+      "full": 15115,
+      "crop": 1691,
+      "keep": 1691,
+      "reserved": 1691,
+      "points": 1,
+      "area": 0,
+      "ms": 62.242,
+      "rssKiB": 37364,
+      "harnessMs": 130.658,
+      "case": 21,
+      "w": 75,
+      "h": 35,
+      "frames": 16,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 57.761,
+          "bytes": 1920,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 701.198,
+          "bytes": 1930,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 49.13,
+          "bytes": 1691,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1691,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1401,
+      "full": 1424,
+      "crop": 1407,
+      "keep": 1407,
+      "reserved": 1401,
+      "points": 3,
+      "area": 2812,
+      "ms": 59.002,
+      "rssKiB": 37044,
+      "harnessMs": 131.314,
+      "case": 22,
+      "w": 75,
+      "h": 38,
+      "frames": 12,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 57.176,
+          "bytes": 1735,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 604.948,
+          "bytes": 1825,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 33.105,
+          "bytes": 1403,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1403,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 12212,
+      "full": 12212,
+      "crop": 12212,
+      "keep": 12212,
+      "reserved": 12212,
+      "points": 1,
+      "area": 0,
+      "ms": 58.323,
+      "rssKiB": 38752,
+      "harnessMs": 122.841,
+      "case": 23,
+      "w": 76,
+      "h": 41,
+      "frames": 9,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 56.061,
+          "bytes": 13090,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 420.592,
+          "bytes": 13195,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 31.122,
+          "bytes": 12225,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 13090,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2290,
+      "full": 27219,
+      "crop": 4645,
+      "keep": 3618,
+      "reserved": 2290,
+      "points": 2,
+      "area": 165,
+      "ms": 54.033,
+      "rssKiB": 38064,
+      "harnessMs": 115.097,
+      "case": 24,
+      "w": 76,
+      "h": 44,
+      "frames": 16,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 98.712,
+          "bytes": 2525,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 797.498,
+          "bytes": 2482,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 72.038,
+          "bytes": 2290,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2482,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2347,
+      "full": 21625,
+      "crop": 2347,
+      "keep": 2347,
+      "reserved": 2347,
+      "points": 1,
+      "area": 0,
+      "ms": 54.09,
+      "rssKiB": 37688,
+      "harnessMs": 111.173,
+      "case": 25,
+      "w": 76,
+      "h": 47,
+      "frames": 13,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 95.984,
+          "bytes": 2557,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 712.279,
+          "bytes": 2495,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 50.089,
+          "bytes": 2347,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2347,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1225,
+      "full": 1240,
+      "crop": 1228,
+      "keep": 1228,
+      "reserved": 1225,
+      "points": 3,
+      "area": 3724,
+      "ms": 53.963,
+      "rssKiB": 37208,
+      "harnessMs": 121.073,
+      "case": 26,
+      "w": 76,
+      "h": 50,
+      "frames": 9,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 61.599,
+          "bytes": 1364,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 425.839,
+          "bytes": 1424,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 31.688,
+          "bytes": 1228,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1228,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 35358,
+      "full": 35362,
+      "crop": 35362,
+      "keep": 35358,
+      "reserved": 35358,
+      "points": 1,
+      "area": 0,
+      "ms": 126.682,
+      "rssKiB": 39336,
+      "harnessMs": 261.774,
+      "case": 27,
+      "w": 76,
+      "h": 53,
+      "frames": 17,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 91.609,
+          "bytes": 37074,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 795.91,
+          "bytes": 37590,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 52.498,
+          "bytes": 35304,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 37074,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2642,
+      "full": 28091,
+      "crop": 4224,
+      "keep": 3657,
+      "reserved": 2642,
+      "points": 2,
+      "area": 165,
+      "ms": 63.199,
+      "rssKiB": 38604,
+      "harnessMs": 157.03,
+      "case": 28,
+      "w": 76,
+      "h": 56,
+      "frames": 13,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 127.285,
+          "bytes": 2837,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 622.728,
+          "bytes": 2791,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 53.845,
+          "bytes": 2642,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2791,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2720,
+      "full": 21199,
+      "crop": 2720,
+      "keep": 2720,
+      "reserved": 2720,
+      "points": 1,
+      "area": 0,
+      "ms": 60.217,
+      "rssKiB": 37348,
+      "harnessMs": 150.712,
+      "case": 29,
+      "w": 76,
+      "h": 60,
+      "frames": 10,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 82.866,
+          "bytes": 2831,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 651.275,
+          "bytes": 2855,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 36.974,
+          "bytes": 2720,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2720,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1657,
+      "full": 1684,
+      "crop": 1659,
+      "keep": 1659,
+      "reserved": 1657,
+      "points": 2,
+      "area": 2128,
+      "ms": 75.695,
+      "rssKiB": 38252,
+      "harnessMs": 141.557,
+      "case": 30,
+      "w": 76,
+      "h": 29,
+      "frames": 17,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 69.564,
+          "bytes": 1923,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 762.402,
+          "bytes": 2063,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 39.018,
+          "bytes": 1659,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1659,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 17920,
+      "full": 17923,
+      "crop": 17923,
+      "keep": 17920,
+      "reserved": 17920,
+      "points": 1,
+      "area": 0,
+      "ms": 86.913,
+      "rssKiB": 38720,
+      "harnessMs": 160.282,
+      "case": 31,
+      "w": 76,
+      "h": 32,
+      "frames": 14,
+      "colors": 10,
+      "variants": {
+        "opt": {
+          "ms": 59.418,
+          "bytes": 18898,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 644.274,
+          "bytes": 19306,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 37.701,
+          "bytes": 17911,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 18898,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2055,
+      "full": 16523,
+      "crop": 4108,
+      "keep": 3057,
+      "reserved": 2131,
+      "points": 2,
+      "area": 165,
+      "ms": 58.995,
+      "rssKiB": 38276,
+      "harnessMs": 121.437,
+      "case": 32,
+      "w": 76,
+      "h": 35,
+      "frames": 10,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 57.61,
+          "bytes": 2191,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 406.249,
+          "bytes": 2145,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 30.313,
+          "bytes": 2055,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2145,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2503,
+      "full": 24133,
+      "crop": 2503,
+      "keep": 2503,
+      "reserved": 2597,
+      "points": 1,
+      "area": 0,
+      "ms": 116.507,
+      "rssKiB": 40672,
+      "harnessMs": 174.469,
+      "case": 33,
+      "w": 76,
+      "h": 38,
+      "frames": 18,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 75.118,
+          "bytes": 2718,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 878.795,
+          "bytes": 2670,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 50.662,
+          "bytes": 2503,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2503,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1733,
+      "full": 1763,
+      "crop": 1739,
+      "keep": 1737,
+      "reserved": 1865,
+      "points": 3,
+      "area": 3116,
+      "ms": 130.457,
+      "rssKiB": 37092,
+      "harnessMs": 183.844,
+      "case": 34,
+      "w": 76,
+      "h": 41,
+      "frames": 14,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 60.844,
+          "bytes": 2024,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 641.363,
+          "bytes": 2134,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 50.429,
+          "bytes": 1739,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1739,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 23271,
+      "full": 23271,
+      "crop": 23271,
+      "keep": 23271,
+      "reserved": 23448,
+      "points": 1,
+      "area": 0,
+      "ms": 112.411,
+      "rssKiB": 38652,
+      "harnessMs": 186.896,
+      "case": 35,
+      "w": 76,
+      "h": 44,
+      "frames": 11,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 63.101,
+          "bytes": 24261,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 546.78,
+          "bytes": 24845,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 32.257,
+          "bytes": 23268,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 24261,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2559,
+      "full": 17666,
+      "crop": 4734,
+      "keep": 3417,
+      "reserved": 2632,
+      "points": 2,
+      "area": 165,
+      "ms": 52.35,
+      "rssKiB": 38308,
+      "harnessMs": 110.649,
+      "case": 36,
+      "w": 76,
+      "h": 47,
+      "frames": 8,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 56.739,
+          "bytes": 2688,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 319.074,
+          "bytes": 2634,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 30.422,
+          "bytes": 2559,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2634,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2945,
+      "full": 30704,
+      "crop": 2945,
+      "keep": 2945,
+      "reserved": 3033,
+      "points": 1,
+      "area": 0,
+      "ms": 103.903,
+      "rssKiB": 39796,
+      "harnessMs": 167.935,
+      "case": 37,
+      "w": 76,
+      "h": 50,
+      "frames": 15,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 65.393,
+          "bytes": 3158,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 619.806,
+          "bytes": 3106,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 47.653,
+          "bytes": 2945,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2945,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1643,
+      "full": 1666,
+      "crop": 1646,
+      "keep": 1645,
+      "reserved": 1763,
+      "points": 2,
+      "area": 3952,
+      "ms": 93.049,
+      "rssKiB": 36600,
+      "harnessMs": 144.81,
+      "case": 38,
+      "w": 76,
+      "h": 53,
+      "frames": 12,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 63.159,
+          "bytes": 1834,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 537.274,
+          "bytes": 1924,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 32.882,
+          "bytes": 1646,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1646,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 21332,
+      "full": 21332,
+      "crop": 21332,
+      "keep": 21332,
+      "reserved": 21492,
+      "points": 1,
+      "area": 0,
+      "ms": 74.897,
+      "rssKiB": 38960,
+      "harnessMs": 137.556,
+      "case": 39,
+      "w": 76,
+      "h": 56,
+      "frames": 8,
+      "colors": 16,
+      "variants": {
+        "opt": {
+          "ms": 58.32,
+          "bytes": 22229,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 328.446,
+          "bytes": 22551,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 28.654,
+          "bytes": 21335,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 22229,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 3927,
+      "full": 51836,
+      "crop": 9068,
+      "keep": 5852,
+      "reserved": 3927,
+      "points": 2,
+      "area": 165,
+      "ms": 57.31,
+      "rssKiB": 39804,
+      "harnessMs": 125.394,
+      "case": 40,
+      "w": 76,
+      "h": 59,
+      "frames": 16,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 71.35,
+          "bytes": 4162,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 638.929,
+          "bytes": 4021,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 57.014,
+          "bytes": 3927,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 4021,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2208,
+      "full": 16769,
+      "crop": 2208,
+      "keep": 2208,
+      "reserved": 2208,
+      "points": 1,
+      "area": 0,
+      "ms": 42.964,
+      "rssKiB": 36584,
+      "harnessMs": 90.751,
+      "case": 41,
+      "w": 76,
+      "h": 29,
+      "frames": 12,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 57.661,
+          "bytes": 2404,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 618.292,
+          "bytes": 2262,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 35.289,
+          "bytes": 2208,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2208,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1160,
+      "full": 1169,
+      "crop": 1170,
+      "keep": 1165,
+      "reserved": 1160,
+      "points": 2,
+      "area": 2432,
+      "ms": 42.221,
+      "rssKiB": 36012,
+      "harnessMs": 90.417,
+      "case": 42,
+      "w": 76,
+      "h": 32,
+      "frames": 9,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 53.391,
+          "bytes": 1214,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 374.338,
+          "bytes": 1274,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 26.999,
+          "bytes": 1170,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1170,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 32179,
+      "full": 32183,
+      "crop": 32183,
+      "keep": 32183,
+      "reserved": 32179,
+      "points": 2,
+      "area": 2660,
+      "ms": 97.968,
+      "rssKiB": 39656,
+      "harnessMs": 178.104,
+      "case": 43,
+      "w": 76,
+      "h": 35,
+      "frames": 16,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 67.045,
+          "bytes": 33024,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 666.381,
+          "bytes": 34048,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 48.776,
+          "bytes": 32173,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 33024,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2686,
+      "full": 27521,
+      "crop": 6303,
+      "keep": 4160,
+      "reserved": 2686,
+      "points": 2,
+      "area": 165,
+      "ms": 116.125,
+      "rssKiB": 38320,
+      "harnessMs": 185.183,
+      "case": 44,
+      "w": 76,
+      "h": 38,
+      "frames": 13,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 61.775,
+          "bytes": 2892,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 533.01,
+          "bytes": 2764,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 40.348,
+          "bytes": 2686,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2764,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2728,
+      "full": 18678,
+      "crop": 2728,
+      "keep": 2728,
+      "reserved": 2728,
+      "points": 1,
+      "area": 0,
+      "ms": 60.102,
+      "rssKiB": 38268,
+      "harnessMs": 122.219,
+      "case": 45,
+      "w": 76,
+      "h": 41,
+      "frames": 9,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 62.867,
+          "bytes": 2911,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 378.628,
+          "bytes": 2775,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 29.259,
+          "bytes": 2728,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2728,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2288,
+      "full": 2318,
+      "crop": 2297,
+      "keep": 2295,
+      "reserved": 2288,
+      "points": 5,
+      "area": 3344,
+      "ms": 79.582,
+      "rssKiB": 39440,
+      "harnessMs": 137.07,
+      "case": 46,
+      "w": 76,
+      "h": 44,
+      "frames": 17,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 60.669,
+          "bytes": 2478,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 728.52,
+          "bytes": 2618,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 45.374,
+          "bytes": 2297,
+          "decoded": "ok"
+        }
+      },
+      "magick": 2297,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 34321,
+      "full": 34324,
+      "crop": 34324,
+      "keep": 34321,
+      "reserved": 34321,
+      "points": 1,
+      "area": 0,
+      "ms": 78.639,
+      "rssKiB": 40512,
+      "harnessMs": 162.65,
+      "case": 47,
+      "w": 76,
+      "h": 47,
+      "frames": 13,
+      "colors": 25,
+      "variants": {
+        "opt": {
+          "ms": 61.455,
+          "bytes": 35231,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 554.973,
+          "bytes": 35975,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 38.907,
+          "bytes": 34334,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 35231,
+      "decoded": "ok"
+    }
+  ],
+  "examples": [
+    {
+      "bytes": 9403,
+      "full": 69646,
+      "crop": 12099,
+      "keep": 9979,
+      "reserved": 9403,
+      "points": 11,
+      "area": 3128,
+      "ms": 317.64,
+      "rssKiB": 52620,
+      "harnessMs": 435.284,
+      "case": "bay",
+      "w": 192,
+      "h": 112,
+      "frames": 25,
+      "colors": 22,
+      "variants": {
+        "opt": {
+          "ms": 217.704,
+          "bytes": 11107,
+          "decoded": "pixels"
+        },
+        "trans": {
+          "ms": 1163.932,
+          "bytes": 11619,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 341.577,
+          "bytes": 10279,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 11619,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 6101,
+      "full": 33770,
+      "crop": 7264,
+      "keep": 6101,
+      "reserved": 6101,
+      "points": 1,
+      "area": 0,
+      "ms": 337.662,
+      "rssKiB": 47556,
+      "harnessMs": 480.015,
+      "case": "radar",
+      "w": 112,
+      "h": 96,
+      "frames": 32,
+      "colors": 22,
+      "variants": {
+        "opt": {
+          "ms": 293.14,
+          "bytes": 6036,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 1493.863,
+          "bytes": 6627,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 171.648,
+          "bytes": 6063,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 6036,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 3221,
+      "full": 24226,
+      "crop": 5212,
+      "keep": 4185,
+      "reserved": 3221,
+      "points": 8,
+      "area": 2401,
+      "ms": 195.619,
+      "rssKiB": 48224,
+      "harnessMs": 310.017,
+      "case": "sparks",
+      "w": 128,
+      "h": 88,
+      "frames": 28,
+      "colors": 22,
+      "variants": {
+        "opt": {
+          "ms": 235.793,
+          "bytes": 3962,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 1293.986,
+          "bytes": 4367,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 173.189,
+          "bytes": 3968,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 3962,
+      "decoded": "ok"
+    }
+  ],
+  "stress": [
+    {
+      "bytes": 3243027,
+      "full": 3243027,
+      "crop": 3243027,
+      "keep": 3243027,
+      "reserved": 3243027,
+      "points": 1,
+      "area": 0,
+      "ms": 2330.018,
+      "rssKiB": 257104,
+      "harnessMs": 4473.871,
+      "case": 48,
+      "w": 512,
+      "h": 512,
+      "frames": 9,
+      "colors": 255,
+      "variants": {
+        "opt": {
+          "ms": 1258.294,
+          "bytes": 3196524,
+          "decoded": "pixels"
+        },
+        "trans": {
+          "ms": 1392.625,
+          "bytes": 3249725,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 682.168,
+          "bytes": 3243026,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 3249725,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 4692,
+      "full": 51516,
+      "crop": 4692,
+      "keep": 4692,
+      "reserved": 4692,
+      "points": 1,
+      "area": 0,
+      "ms": 1352.058,
+      "rssKiB": 48148,
+      "harnessMs": 1454.102,
+      "case": 49,
+      "w": 40,
+      "h": 40,
+      "frames": 120,
+      "colors": 7,
+      "variants": {
+        "opt": {
+          "ms": 151.566,
+          "bytes": 5588,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 5189.701,
+          "bytes": 5894,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 248.531,
+          "bytes": 4692,
+          "decoded": "ok"
+        }
+      },
+      "magick": 4692,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 4642,
+      "full": 8946,
+      "crop": 4669,
+      "keep": 4669,
+      "reserved": 4990,
+      "points": 6,
+      "area": 4424,
+      "ms": 903.995,
+      "rssKiB": 56504,
+      "harnessMs": 1042.805,
+      "case": 50,
+      "w": 160,
+      "h": 150,
+      "frames": 31,
+      "colors": 32,
+      "variants": {
+        "opt": {
+          "ms": 240.97,
+          "bytes": 5151,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 1442.094,
+          "bytes": 5430,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 257.759,
+          "bytes": 4663,
+          "decoded": "ok"
+        }
+      },
+      "magick": 4663,
+      "decoded": "ok"
+    }
+  ],
+  "holdout": [
+    {
+      "bytes": 1111,
+      "full": 2866,
+      "crop": 1119,
+      "keep": 1111,
+      "reserved": 1111,
+      "points": 1,
+      "area": 0,
+      "ms": 39.844,
+      "rssKiB": 37512,
+      "harnessMs": 163.874,
+      "case": 100,
+      "w": 96,
+      "h": 32,
+      "frames": 9,
+      "colors": 3,
+      "variants": {
+        "opt": {
+          "ms": 203.647,
+          "bytes": 1219,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 468.036,
+          "bytes": 1284,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 30.614,
+          "bytes": 1078,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 1219,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1288,
+      "full": 4303,
+      "crop": 1288,
+      "keep": 1288,
+      "reserved": 1288,
+      "points": 1,
+      "area": 0,
+      "ms": 40.161,
+      "rssKiB": 37708,
+      "harnessMs": 109.991,
+      "case": 101,
+      "w": 109,
+      "h": 49,
+      "frames": 10,
+      "colors": 3,
+      "variants": {
+        "opt": {
+          "ms": 83.869,
+          "bytes": 1321,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 455.353,
+          "bytes": 1288,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 37.135,
+          "bytes": 1288,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1288,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 9169,
+      "full": 10450,
+      "crop": 10450,
+      "keep": 9169,
+      "reserved": 9169,
+      "points": 1,
+      "area": 0,
+      "ms": 79.941,
+      "rssKiB": 40004,
+      "harnessMs": 167.214,
+      "case": 102,
+      "w": 122,
+      "h": 66,
+      "frames": 11,
+      "colors": 3,
+      "variants": {
+        "opt": {
+          "ms": 119.151,
+          "bytes": 9218,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 463.437,
+          "bytes": 9289,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 35.161,
+          "bytes": 7671,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 9218,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1274,
+      "full": 7157,
+      "crop": 1274,
+      "keep": 1274,
+      "reserved": 1274,
+      "points": 1,
+      "area": 0,
+      "ms": 61.825,
+      "rssKiB": 38620,
+      "harnessMs": 135.107,
+      "case": 103,
+      "w": 135,
+      "h": 46,
+      "frames": 12,
+      "colors": 3,
+      "variants": {
+        "opt": {
+          "ms": 80.977,
+          "bytes": 1370,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 583.542,
+          "bytes": 1465,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 55.304,
+          "bytes": 1283,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 1370,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2209,
+      "full": 10803,
+      "crop": 2257,
+      "keep": 2209,
+      "reserved": 2209,
+      "points": 1,
+      "area": 0,
+      "ms": 66.688,
+      "rssKiB": 38804,
+      "harnessMs": 159.887,
+      "case": 104,
+      "w": 148,
+      "h": 63,
+      "frames": 13,
+      "colors": 6,
+      "variants": {
+        "opt": {
+          "ms": 98.828,
+          "bytes": 2385,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 604.372,
+          "bytes": 2599,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 69.693,
+          "bytes": 2188,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2385,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1670,
+      "full": 7564,
+      "crop": 1670,
+      "keep": 1670,
+      "reserved": 1670,
+      "points": 1,
+      "area": 0,
+      "ms": 67.616,
+      "rssKiB": 38312,
+      "harnessMs": 153.615,
+      "case": 105,
+      "w": 108,
+      "h": 43,
+      "frames": 14,
+      "colors": 6,
+      "variants": {
+        "opt": {
+          "ms": 70.795,
+          "bytes": 1738,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 579.78,
+          "bytes": 1750,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 45.82,
+          "bytes": 1670,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1670,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 13521,
+      "full": 17430,
+      "crop": 17430,
+      "keep": 13521,
+      "reserved": 13521,
+      "points": 1,
+      "area": 0,
+      "ms": 112.868,
+      "rssKiB": 40224,
+      "harnessMs": 206.628,
+      "case": 106,
+      "w": 121,
+      "h": 60,
+      "frames": 15,
+      "colors": 6,
+      "variants": {
+        "opt": {
+          "ms": 77.676,
+          "bytes": 13635,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 655.277,
+          "bytes": 13857,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 50.617,
+          "bytes": 13866,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 13635,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1710,
+      "full": 12023,
+      "crop": 1747,
+      "keep": 1710,
+      "reserved": 1710,
+      "points": 1,
+      "area": 0,
+      "ms": 60.617,
+      "rssKiB": 40120,
+      "harnessMs": 147.832,
+      "case": 107,
+      "w": 134,
+      "h": 40,
+      "frames": 16,
+      "colors": 6,
+      "variants": {
+        "opt": {
+          "ms": 77.571,
+          "bytes": 1804,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 697.107,
+          "bytes": 2089,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 57.261,
+          "bytes": 1752,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 1804,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2779,
+      "full": 15475,
+      "crop": 2833,
+      "keep": 2779,
+      "reserved": 2779,
+      "points": 1,
+      "area": 0,
+      "ms": 126.456,
+      "rssKiB": 40672,
+      "harnessMs": 239.752,
+      "case": 108,
+      "w": 147,
+      "h": 57,
+      "frames": 17,
+      "colors": 8,
+      "variants": {
+        "opt": {
+          "ms": 118.601,
+          "bytes": 3030,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 809.281,
+          "bytes": 3481,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 89.292,
+          "bytes": 2697,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 3030,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1694,
+      "full": 5184,
+      "crop": 1694,
+      "keep": 1694,
+      "reserved": 1756,
+      "points": 1,
+      "area": 0,
+      "ms": 67.069,
+      "rssKiB": 36500,
+      "harnessMs": 134.384,
+      "case": 109,
+      "w": 107,
+      "h": 37,
+      "frames": 9,
+      "colors": 8,
+      "variants": {
+        "opt": {
+          "ms": 57.987,
+          "bytes": 1756,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 374.744,
+          "bytes": 1694,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 28.104,
+          "bytes": 1694,
+          "decoded": "ok"
+        }
+      },
+      "magick": 1694,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 9283,
+      "full": 11641,
+      "crop": 11641,
+      "keep": 9294,
+      "reserved": 9283,
+      "points": 2,
+      "area": 6480,
+      "ms": 123.696,
+      "rssKiB": 39456,
+      "harnessMs": 221.177,
+      "case": 110,
+      "w": 120,
+      "h": 54,
+      "frames": 10,
+      "colors": 8,
+      "variants": {
+        "opt": {
+          "ms": 76.723,
+          "bytes": 9444,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 421.967,
+          "bytes": 9696,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 32.372,
+          "bytes": 9551,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 9444,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 1683,
+      "full": 8440,
+      "crop": 1683,
+      "keep": 1683,
+      "reserved": 1736,
+      "points": 1,
+      "area": 0,
+      "ms": 68.942,
+      "rssKiB": 39396,
+      "harnessMs": 137.792,
+      "case": 111,
+      "w": 133,
+      "h": 34,
+      "frames": 11,
+      "colors": 8,
+      "variants": {
+        "opt": {
+          "ms": 59.452,
+          "bytes": 1866,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 459.606,
+          "bytes": 2206,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 39.55,
+          "bytes": 1665,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 1866,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2875,
+      "full": 14605,
+      "crop": 3150,
+      "keep": 2875,
+      "reserved": 2875,
+      "points": 1,
+      "area": 0,
+      "ms": 73.54,
+      "rssKiB": 39804,
+      "harnessMs": 175.845,
+      "case": 112,
+      "w": 146,
+      "h": 51,
+      "frames": 12,
+      "colors": 17,
+      "variants": {
+        "opt": {
+          "ms": 88.267,
+          "bytes": 3145,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 543.576,
+          "bytes": 3403,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 54.117,
+          "bytes": 2962,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 3145,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 3843,
+      "full": 15788,
+      "crop": 3843,
+      "keep": 3843,
+      "reserved": 3843,
+      "points": 1,
+      "area": 0,
+      "ms": 66.207,
+      "rssKiB": 40236,
+      "harnessMs": 137.249,
+      "case": 113,
+      "w": 106,
+      "h": 68,
+      "frames": 13,
+      "colors": 17,
+      "variants": {
+        "opt": {
+          "ms": 74.162,
+          "bytes": 4081,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 553.116,
+          "bytes": 3843,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 61.244,
+          "bytes": 3843,
+          "decoded": "ok"
+        }
+      },
+      "magick": 3843,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 13417,
+      "full": 19722,
+      "crop": 19722,
+      "keep": 13571,
+      "reserved": 13417,
+      "points": 2,
+      "area": 5712,
+      "ms": 94.013,
+      "rssKiB": 39756,
+      "harnessMs": 180.465,
+      "case": 114,
+      "w": 119,
+      "h": 48,
+      "frames": 14,
+      "colors": 17,
+      "variants": {
+        "opt": {
+          "ms": 71.267,
+          "bytes": 13895,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 580.533,
+          "bytes": 14819,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 42.192,
+          "bytes": 15869,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 13895,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 2779,
+      "full": 22706,
+      "crop": 2868,
+      "keep": 2779,
+      "reserved": 2779,
+      "points": 1,
+      "area": 0,
+      "ms": 84.291,
+      "rssKiB": 39904,
+      "harnessMs": 189.074,
+      "case": 115,
+      "w": 132,
+      "h": 65,
+      "frames": 15,
+      "colors": 17,
+      "variants": {
+        "opt": {
+          "ms": 112.707,
+          "bytes": 2991,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 719.004,
+          "bytes": 3397,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 97.978,
+          "bytes": 2844,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 2991,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 3844,
+      "full": 25883,
+      "crop": 4191,
+      "keep": 3844,
+      "reserved": 3844,
+      "points": 1,
+      "area": 0,
+      "ms": 73.286,
+      "rssKiB": 39788,
+      "harnessMs": 208.24,
+      "case": 116,
+      "w": 145,
+      "h": 45,
+      "frames": 16,
+      "colors": 39,
+      "variants": {
+        "opt": {
+          "ms": 96.262,
+          "bytes": 4294,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 789.582,
+          "bytes": 4448,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 85.261,
+          "bytes": 3983,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 4294,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 4854,
+      "full": 28146,
+      "crop": 4854,
+      "keep": 4854,
+      "reserved": 4854,
+      "points": 1,
+      "area": 0,
+      "ms": 85.715,
+      "rssKiB": 40164,
+      "harnessMs": 186.288,
+      "case": 117,
+      "w": 105,
+      "h": 62,
+      "frames": 17,
+      "colors": 39,
+      "variants": {
+        "opt": {
+          "ms": 101.898,
+          "bytes": 5310,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 805.458,
+          "bytes": 6262,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 66.801,
+          "bytes": 4854,
+          "decoded": "ok"
+        }
+      },
+      "magick": 4854,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 9140,
+      "full": 14627,
+      "crop": 14627,
+      "keep": 9191,
+      "reserved": 9140,
+      "points": 2,
+      "area": 4956,
+      "ms": 65.091,
+      "rssKiB": 39304,
+      "harnessMs": 168.691,
+      "case": 118,
+      "w": 118,
+      "h": 42,
+      "frames": 9,
+      "colors": 39,
+      "variants": {
+        "opt": {
+          "ms": 98.475,
+          "bytes": 9607,
+          "decoded": "ok"
+        },
+        "trans": {
+          "ms": 434.018,
+          "bytes": 10727,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 32.811,
+          "bytes": 12195,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 9607,
+      "decoded": "ok"
+    },
+    {
+      "bytes": 3253,
+      "full": 19789,
+      "crop": 3341,
+      "keep": 3253,
+      "reserved": 3253,
+      "points": 1,
+      "area": 0,
+      "ms": 66.664,
+      "rssKiB": 39076,
+      "harnessMs": 180.444,
+      "case": 119,
+      "w": 131,
+      "h": 59,
+      "frames": 10,
+      "colors": 39,
+      "variants": {
+        "opt": {
+          "ms": 89.522,
+          "bytes": 3560,
+          "decoded": "pixels"
+        },
+        "trans": {
+          "ms": 509.117,
+          "bytes": 3945,
+          "decoded": "ok"
+        },
+        "map": {
+          "ms": 54.887,
+          "bytes": 3297,
+          "decoded": "pixels"
+        }
+      },
+      "magick": 3945,
+      "decoded": "ok"
+    }
+  ],
+  "validation": {
+    "count": 20,
+    "validMagick": 20,
+    "smaller": 15,
+    "equal": 5,
+    "larger": 0,
+    "gainsOverReserved": 2,
+    "gainsOverKeep": 3,
+    "totals": {
+      "full": 274602,
+      "crop": 111682,
+      "keep": 91612,
+      "reserved": 91511,
+      "bytes": 91396,
+      "magick": 95197
+    }
+  }
+}

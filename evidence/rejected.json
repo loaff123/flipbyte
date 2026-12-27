@@ -1,0 +1,6 @@
+{
+  "case": "blink",
+  "offset": 13,
+  "mutation": "toggle low bit of first palette red",
+  "base64": "R0lGODlhBQADAPAAADQmSvyQciH/C05FVFNDQVBFMi4wAwEAAAAh+QQEKAAAACwAAAAABQADAAACBYQfkGcFACH5BAQGAAAALAEAAQADAAEAAAIChAsAIfkEBBkAAAAsAQABAAMAAQAAAgIMUgA7"
+}

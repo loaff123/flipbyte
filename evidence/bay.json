@@ -1,0 +1,363 @@
+{
+  "width": 192,
+  "height": 112,
+  "delays": [
+    45,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    20
+  ],
+  "colors": 22,
+  "cap": 21504,
+  "full": 69646,
+  "crop": 12099,
+  "keep": 9979,
+  "frontier": [
+    {
+      "area": 0,
+      "bytes": 9979
+    },
+    {
+      "area": 884,
+      "bytes": 9971
+    },
+    {
+      "area": 1254,
+      "bytes": 9948
+    },
+    {
+      "area": 1660,
+      "bytes": 9933
+    },
+    {
+      "area": 1974,
+      "bytes": 9894
+    },
+    {
+      "area": 2266,
+      "bytes": 9835
+    },
+    {
+      "area": 2331,
+      "bytes": 9780
+    },
+    {
+      "area": 2457,
+      "bytes": 9738
+    },
+    {
+      "area": 2783,
+      "bytes": 9697
+    },
+    {
+      "area": 3025,
+      "bytes": 9685
+    },
+    {
+      "area": 3128,
+      "bytes": 9403
+    }
+  ],
+  "plan": {
+    "tableBits": 5,
+    "area": 3128,
+    "bytes": 9403,
+    "steps": [
+      {
+        "x": 0,
+        "y": 0,
+        "w": 192,
+        "h": 112,
+        "mode": "full",
+        "bytes": 2641,
+        "restore": false,
+        "base": -1
+      },
+      {
+        "x": 113,
+        "y": 40,
+        "w": 34,
+        "h": 12,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 80,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 96,
+        "y": 36,
+        "w": 51,
+        "h": 16,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 120,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 79,
+        "y": 31,
+        "w": 68,
+        "h": 21,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 181,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 65,
+        "y": 29,
+        "w": 82,
+        "h": 23,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 218,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 52,
+        "y": 28,
+        "w": 95,
+        "h": 24,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 274,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 41,
+        "y": 27,
+        "w": 106,
+        "h": 25,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 324,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 32,
+        "y": 27,
+        "w": 115,
+        "h": 25,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 358,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 24,
+        "y": 28,
+        "w": 123,
+        "h": 24,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 404,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 18,
+        "y": 30,
+        "w": 129,
+        "h": 22,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 410,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 14,
+        "y": 32,
+        "w": 133,
+        "h": 23,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 424,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 11,
+        "y": 34,
+        "w": 136,
+        "h": 23,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 404,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 11,
+        "y": 37,
+        "w": 136,
+        "h": 23,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 368,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 11,
+        "y": 40,
+        "w": 136,
+        "h": 23,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 373,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 14,
+        "y": 42,
+        "w": 133,
+        "h": 23,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 370,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 18,
+        "y": 45,
+        "w": 129,
+        "h": 22,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 346,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 24,
+        "y": 45,
+        "w": 123,
+        "h": 24,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 361,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 32,
+        "y": 45,
+        "w": 115,
+        "h": 25,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 349,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 41,
+        "y": 45,
+        "w": 106,
+        "h": 25,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 324,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 52,
+        "y": 45,
+        "w": 95,
+        "h": 24,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 289,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 65,
+        "y": 45,
+        "w": 82,
+        "h": 23,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 233,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 79,
+        "y": 45,
+        "w": 68,
+        "h": 21,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 192,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 96,
+        "y": 45,
+        "w": 51,
+        "h": 16,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 121,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 113,
+        "y": 45,
+        "w": 34,
+        "h": 12,
+        "mode": "mask",
+        "slot": 22,
+        "bytes": 86,
+        "base": 0,
+        "restore": true
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1,
+        "mode": "span",
+        "slot": 22,
+        "bytes": 24,
+        "base": 0,
+        "restore": false
+      }
+    ]
+  }
+}

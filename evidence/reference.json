@@ -1,0 +1,1 @@
+{"cases": 250, "compact_wins": 111, "decoded_frames": 1499, "decoded_pixels": 1180021, "disposal_paths": 7728, "exhaustive_cases": 247, "frontier_points": 441, "reserved_wins": 2, "restore_frames": 303, "reused_slots": 176, "seed": 252817790, "table_path_pairs": 11344, "tradeoff_cases": 150, "transparent_frames": 516}

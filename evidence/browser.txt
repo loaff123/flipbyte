@@ -1,0 +1,5 @@
+Local prefix /flipbyte/ 156.0.8078.79
+PASS 1366 900 languages, keyboard, layout, timeline, limits, play, PNG, errors, delay, GIF, JSON, reload
+PASS 390 844 languages, keyboard, layout, timeline, limits, play, PNG, errors, delay, GIF, JSON, reload
+PASS 320 720 languages, keyboard, layout, timeline, limits, play, PNG, errors, delay, GIF, JSON, reload
+PASS 768 1024 languages, keyboard, layout, timeline, limits, play, PNG, errors, delay, GIF, JSON, reload

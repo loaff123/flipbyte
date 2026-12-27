@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14141b">
+<link rel="icon" href="data:,">
+<title>FlipByte · Pixel GIF studio</title>
+<link rel="stylesheet" href="./style.css">
+<header><div class="wrap line">
+  <div class="brand"><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true" fill="currentColor"><path d="M1 5h8v22H1zM12 2h8v22h-8zM23 8h8v19h-8z"/></svg>FlipByte</div>
+  <div class="row"><span id="privacy"></span><button id="lang" lang="zh-Hans">简体中文</button></div>
+</div></header>
+<main class="wrap">
+  <div class="line intro"><div><h1 id="title"></h1><p id="sub"></p></div>
+    <div class="row"><select id="scene"></select><button id="open"></button></div>
+  </div>
+  <div id="status" role="status"></div>
+  <div id="studio" hidden>
+    <section class="card editor">
+      <div class="line top"><h2 id="preview"></h2>
+        <div class="row switch"><button id="composite"></button><button id="delta"></button><button id="base"></button></div>
+      </div>
+      <div class="screen"><canvas id="canvas" role="img"></canvas></div>
+      <div class="line transport">
+        <div class="row"><button id="play"></button><button id="prev">‹</button><span id="counter"></span><button id="next">›</button></div>
+        <span id="geometry"></span>
+      </div>
+      <div class="track"><div id="bars" aria-hidden="true"></div><input type="range" id="frame" min="1" step="1"></div>
+      <div id="frameinfo"></div>
+      <form class="row" id="clock"><label for="delay" id="time"></label><input id="delay" required type="number" min="2" max="65535" step="1"><button id="apply"></button><button type="button" id="all"></button></form>
+    </section>
+    <section class="card output">
+      <div class="line"><h2 id="out"></h2><span id="tag"></span></div>
+      <div class="line total"><strong id="bytes"></strong><span id="saving"></span></div>
+      <div id="compare"></div>
+      <hr>
+      <div class="line"><label id="limit" for="cap"></label><output id="area" for="cap"></output></div>
+      <input id="cap" type="range" min="0" step="1">
+      <div class="line ends"><button id="zero"></button><button id="best"></button></div>
+      <p id="caption"></p>
+      <div id="note"></div>
+      <div class="exports"><button class="primary" id="save"></button>
+      <div class="row"><button id="project"></button><button id="audit"></button></div></div>
+    </section>
+  </div>
+  <details><summary id="why"></summary><p id="explanation"></p><p id="bound"></p></details>
+  <footer id="footer"></footer>
+</main>
+<dialog aria-labelledby="loadtitle">
+  <div class="line"><h2 id="loadtitle"></h2><button type="button" id="close">×</button></div>
+  <p id="hint"></p>
+  <form id="reader">
+    <input type="file" id="file" accept=".png,.json" required>
+    <div id="grid" class="row">
+      <label><span id="colsLabel"></span><input type="number" id="cols" min="1" max="120" value="4" required></label>
+      <label><span id="rowsLabel"></span><input type="number" id="rows" min="1" max="120" value="1" required></label>
+      <label><span id="tickLabel"></span><input type="number" id="tick" min="2" max="65535" value="10" required></label>
+    </div>
+    <p id="rules"></p><div id="problem" role="alert"></div>
+    <button id="load" class="primary"></button>
+  </form>
+</dialog>
+<script type="module" src="./app.mjs"></script>
+</html>
