@@ -1,6 +1,6 @@
 # FlipByte
 
-[简体中文](#简体中文)
+[Open FlipByte](https://loaff123.github.io/flipbyte/) · [简体中文](#简体中文)
 
 The 25-frame lighthouse loop takes 69,646 bytes as full frames. Cropping reduces it to 12,099. Choosing which pixels to skip takes it to 9,979. Allow the player to restore a rectangle of up to 3,128 pixels and the file falls to **9,403 bytes**, with the same decoded colours and delays.
 
